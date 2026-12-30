@@ -1,0 +1,101 @@
+{
+  "formula": "WCAG relative sRGB luminance; (L1 + 0.05) / (L2 + 0.05)",
+  "pairs": [
+    {
+      "foreground": "paper",
+      "background": "night",
+      "ratio": 16.2616,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "paper",
+      "background": "panel",
+      "ratio": 14.2319,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "slate",
+      "background": "night",
+      "ratio": 9.238,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "slate",
+      "background": "panel",
+      "ratio": 8.085,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "coral",
+      "background": "night",
+      "ratio": 7.4379,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "mint",
+      "background": "night",
+      "ratio": 10.2925,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "ink",
+      "background": "paper",
+      "ratio": 13.903,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "ink",
+      "background": "cloud",
+      "ratio": 15.4159,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "ash",
+      "background": "paper",
+      "ratio": 5.4109,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "ash",
+      "background": "cloud",
+      "ratio": 5.9997,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "clay",
+      "background": "paper",
+      "ratio": 5.4263,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "cloud",
+      "background": "clay",
+      "ratio": 6.0168,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "pine",
+      "background": "paper",
+      "ratio": 4.7499,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "pine",
+      "background": "cloud",
+      "ratio": 5.2668,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "night",
+      "background": "coral",
+      "ratio": 7.4379,
+      "passesNormalText4_5": true
+    },
+    {
+      "foreground": "#FFFFFF",
+      "background": "coral",
+      "ratio": 2.4615,
+      "passesNormalText4_5": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+/* FeatherSing brand version 0.3 - optional integration tokens. */
+:root {
+  --fs-night: #10151D;
+  --fs-panel: #1A222D;
+  --fs-paper: #F5F1EA;
+  --fs-coral: #FF8066;
+  --fs-mint: #65D5BD;
+  --fs-slate: #AFB9C8;
+  --fs-ink: #1B2430;
+  --fs-clay: #A93F2E;
+  --fs-line: #384353;
+  --fs-cloud: #FFFDFA;
+  --fs-ash: #586373;
+  --fs-pine: #237860;
+  --fs-stone: #DDD5CB;
+  --fs-font: "Manrope", "Segoe UI", sans-serif;
+  --fs-radius-button: 10px;
+  --fs-radius-card: 16px;
+  --fs-space-unit: 4px;
+}
+:root, [data-fs-theme="dark"] {
+  --fs-background: var(--fs-night);
+  --fs-surface: var(--fs-panel);
+  --fs-text: var(--fs-paper);
+  --fs-text-muted: var(--fs-slate);
+  --fs-primary: var(--fs-coral);
+  --fs-on-primary: var(--fs-night);
+  --fs-success: var(--fs-mint);
+  --fs-border: var(--fs-line);
+  --fs-pitch-target: var(--fs-coral);
+  --fs-pitch-trace: var(--fs-paper);
+}
+[data-fs-theme="light"] {
+  --fs-background: var(--fs-paper);
+  --fs-surface: var(--fs-cloud);
+  --fs-text: var(--fs-ink);
+  --fs-text-muted: var(--fs-ash);
+  --fs-primary: var(--fs-clay);
+  --fs-on-primary: var(--fs-cloud);
+  --fs-success: var(--fs-pine);
+  --fs-border: var(--fs-stone);
+  --fs-pitch-target: var(--fs-clay);
+  --fs-pitch-trace: var(--fs-ink);
+}

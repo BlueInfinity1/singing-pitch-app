@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "types": [
+      "node"
+    ],
+    "target": "ES2022"
+  },
+  "include": [
+    "vite.config.ts",
+    "eslint.config.js"
+  ]
+}

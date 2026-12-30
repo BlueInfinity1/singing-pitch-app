@@ -1,0 +1,44 @@
+name: Windows checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      FEATHERSING_ENABLE_AI: '0'
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Use Node.js 24
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm run verify
+      - name: Package the Windows app
+        run: npm exec -- electron-builder --win --dir --publish never
+      - name: Check the package contents
+        shell: pwsh
+        run: |
+          $root = 'release/win-unpacked'
+          foreach ($file in 'FeatherSing.exe', 'resources/app.asar', 'resources/brand/feathersing.ico', 'resources/licenses/OFL-Manrope.txt') {
+            if (!(Test-Path -LiteralPath (Join-Path $root $file) -PathType Leaf)) {
+              throw "Missing $file"
+            }
+          }
+          if (Test-Path -LiteralPath "$root/resources/midi") {
+            throw 'Unexpected song library in public package'
+          }
